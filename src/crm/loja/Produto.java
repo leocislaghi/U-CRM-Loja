@@ -25,7 +25,9 @@ public class Produto {
     } else{
         System.out.println("Quantidade Inválida ");
     }
+    
     }
+    
 
     public String getNome() {
         return nome;
@@ -51,5 +53,15 @@ public class Produto {
         this.quantidade = quantidade;
     }
     
+    public void Apresentar(){
+        System.out.println("===PRODUTO===");    
+        System.out.println("Nome: "+ nome);
+        System.out.println("Preco: "+ preco);
+        System.out.println("Quantidade: "+ quantidade);
+        
+    }
     
+    public String MostrarNomeProduto(){
+        return nome;
+    }
 }

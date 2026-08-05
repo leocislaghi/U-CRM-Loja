@@ -13,6 +13,7 @@ public class CRMLoja {
         
         System.out.println(produto.getQuantidade());
         
+       produto.Apresentar();
     }
     
 }
