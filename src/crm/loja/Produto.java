@@ -1,9 +1,9 @@
 package crm.loja;
 public class Produto {
     
-    public String nome;
+    public String nome; 
     public double preco;
-    public int quantidade;
+    public int quantidade; 
     
     public void Vender(int quantidadeVendida){
         
@@ -59,9 +59,5 @@ public class Produto {
         System.out.println("Preco: "+ preco);
         System.out.println("Quantidade: "+ quantidade);
         
-    }
-    
-    public String MostrarNomeProduto(){
-        return nome;
     }
 }

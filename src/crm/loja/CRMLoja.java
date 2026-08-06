@@ -14,6 +14,32 @@ public class CRMLoja {
         System.out.println(produto.getQuantidade());
         
        produto.Apresentar();
+       
+       //Aqui acaba a parte da classe produto
+       
+       //Aqui começa a parte da classe alimento
+       Alimento arroz = new Alimento();
+       
+       arroz.setNome("Arroz");
+       arroz.setPreco(30);
+       arroz.setQuantidade(50);
+       arroz.setValidade("19/12/2026");
+       
+       arroz.Vender(2);
+       
+       arroz.Apresentar();
+              
+       //Aqui acaba a parte da classe alimento
+       //Aqui começa a parte da classe eletronico
+       Eletronico mouse = new Eletronico();
+       
+       mouse.setNome("Mouse sem fio");
+       mouse.setPreco(80);
+       mouse.setQuantidade(30);
+       
+       mouse.Vender(5);
+       
+       mouse.Apresentar();
     }
     
 }
