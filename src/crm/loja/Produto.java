@@ -3,20 +3,40 @@ public class Produto {
     
     public String nome; 
     public double preco;
-    public int quantidade; 
+    public int quantidade;
+    private Fornecedor fornecedor;
     
-    public void Vender(int quantidadeVendida){
-        
-        if  (quantidadeVendida <= 0) {
-            System.out.println("Quantidade Inválida");
-        } else if (quantidadeVendida > quantidade) {
-            System.out.println("Estoque insuficiente !");
-        } else { 
-            quantidade -= quantidadeVendida;
-            System.out.println("Venda realizada com sucesso !");
-        }
-        
+    public void Vender(double pagamento) {
+
+    if (quantidade <= 0) {
+        System.out.println("Estoque insuficiente!");
+    } else if (pagamento < preco) {
+        System.out.println("Pagamento insuficiente!");
+    } else {
+        quantidade--;
+        System.out.println("Venda realizada com sucesso!");
     }
+
+}
+    
+    public void Vender(double pagamento, double desconto) {
+
+    double valorFinal = preco - desconto;
+    
+    if (desconto < 0 || desconto > preco) {
+        System.out.println("Desconto inválido.");
+        return;
+    }
+    if (quantidade <= 0) {
+        System.out.println("Estoque insuficiente!");
+    } else if (pagamento < valorFinal) {
+        System.out.println("Pagamento insuficiente!");
+    } else {
+        quantidade--;
+        System.out.println("Venda realizada com desconto!");
+    }
+
+}
     
     public void reporEstoque(int quantidadeReposicao) {
     if (quantidadeReposicao > 0) {
@@ -52,7 +72,7 @@ public class Produto {
     public void setQuantidade(int quantidade) {
         this.quantidade = quantidade;
     }
-    
+  
     public void Apresentar(){
         System.out.println("===PRODUTO===");    
         System.out.println("Nome: "+ nome);
@@ -60,4 +80,9 @@ public class Produto {
         System.out.println("Quantidade: "+ quantidade);
         
     }
+    
+    public void setFornecedor(Fornecedor fornecedor) {
+    this.fornecedor = fornecedor;
+}
+    
 }
