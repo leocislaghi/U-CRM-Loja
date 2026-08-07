@@ -40,6 +40,17 @@ public class CRMLoja {
        mouse.Vender(5);
        
        mouse.Apresentar();
+       //Aqui acaba a parte da classe eletronico
+       Smartphone iphone = new Smartphone();
+       
+       iphone.setNome("Apple Iphone 17");
+       iphone.setPreco(5500);
+       iphone.setQuantidade(4);
+       iphone.setMarca("Iphone");
+       iphone.setTela(6.8);
+       iphone.setGarantia(12);
+       
+       iphone.Apresentar();
     }
     
 }
